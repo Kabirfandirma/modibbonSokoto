@@ -247,21 +247,44 @@ header {
   font-size: 1rem;
 }
 
+/* Contact Info Styling */
 .contact-info {
-  flex: 1 1 300px;
-  text-align: left;
+  text-align: center;
+  margin-top: 1rem;
+  line-height: 1.8;
+}
+
+.contact-info p {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.contact-info strong {
+  color: var(--dark);
+}
+
+.contact-info .socials {
+  margin-top: 0.8rem;
 }
 
 .contact-info .socials a {
   display: inline-block;
-  margin-right: 1rem;
-  text-decoration: none;
+  margin: 0 10px;
+  padding: 8px 16px;
+  background-color: var(--primary);
   color: var(--dark);
+  border-radius: 25px;
   font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
 }
 
 .contact-info .socials a:hover {
-  color: var(--primary);
+  background-color: #b99329;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
 /* Footer */
