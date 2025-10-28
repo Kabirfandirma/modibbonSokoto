@@ -190,12 +190,15 @@ header {
   gap: 2rem;
   width: 90%;
   margin: auto;
+  justify-items: center; 
+  align-items: center; 
 }
 
 .video-item video {
   width: 100%;
   border-radius: 15px;
   border: 2px solid var(--primary);
+
 }
 
 .video-item h3 {
